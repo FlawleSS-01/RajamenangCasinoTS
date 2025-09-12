@@ -1,0 +1,172 @@
+.ticker-bar {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%);
+  border-bottom: 1px solid rgba(102, 126, 234, 0.3);
+  overflow: hidden;
+  position: relative;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.ticker-bar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.ticker-content {
+  display: flex;
+  white-space: nowrap;
+  animation: scroll 60s linear infinite;
+  gap: 3rem;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-item {
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  position: relative;
+}
+
+.ticker-item::after {
+  content: '•';
+  color: #667eea;
+  margin-left: 3rem;
+  font-weight: bold;
+}
+
+.ticker-item:last-child::after {
+  display: none;
+}
+
+/* Hover effect to pause animation */
+.ticker-bar:hover .ticker-content {
+  animation-play-state: paused;
+}
+
+/* Glow effects for currency */
+.ticker-item:contains('USD'),
+.ticker-item:contains('EUR'),
+.ticker-item:contains('GBP'),
+.ticker-item:contains('BTC') {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(16, 185, 129, 0.1));
+  border-radius: var(--border-radius-small);
+  padding: 0.25rem 0.75rem;
+}
+
+/* Winner announcements with special styling */
+.ticker-item:contains('won'),
+.ticker-item:contains('hit'),
+.ticker-item:contains('jackpot') {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(255, 140, 0, 0.2));
+  border-radius: var(--border-radius-small);
+  padding: 0.25rem 0.75rem;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .ticker-bar {
+    height: 35px;
+  }
+  
+  .ticker-item {
+    font-size: 0.8rem;
+    gap: 0.25rem;
+  }
+  
+  .ticker-content {
+    animation-duration: 45s;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ticker-bar {
+    height: 32px;
+  }
+  
+  .ticker-item {
+    font-size: 0.75rem;
+    padding: 0 0.5rem;
+  }
+  
+  .ticker-item::after {
+    margin-left: 2rem;
+  }
+  
+  .ticker-content {
+    animation-duration: 40s;
+    gap: 1.5rem;
+  }
+}
+
+/* Pause on hover for mobile */
+@media (hover: none) {
+  .ticker-bar:active .ticker-content {
+    animation-play-state: paused;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .ticker-bar {
+    background: #000;
+    border-color: #fff;
+  }
+  
+  .ticker-item {
+    color: #fff;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .ticker-content {
+    animation-duration: 120s;
+  }
+  
+  .ticker-bar::before {
+    animation: none;
+  }
+  
+  .ticker-item {
+    animation: none;
+  }
+}

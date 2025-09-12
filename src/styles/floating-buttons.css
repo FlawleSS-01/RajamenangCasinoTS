@@ -1,0 +1,229 @@
+.floating-buttons {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 1000;
+}
+
+.floating-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all var(--animation-speed) ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.floating-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.floating-btn:hover::before {
+  left: 100%;
+}
+
+.floating-btn:hover {
+  transform: translateX(-5px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+.floating-btn i {
+  font-size: 1.1rem;
+  min-width: 20px;
+}
+
+.register-btn {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  animation-delay: 0s;
+}
+
+.register-btn:hover {
+  background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+  box-shadow: 0 12px 35px rgba(240, 147, 251, 0.5);
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  animation-delay: 0.5s;
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+  box-shadow: 0 12px 35px rgba(79, 172, 254, 0.5);
+}
+
+.bonus-btn {
+  background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+  color: #1a1a1a;
+  animation-delay: 1s;
+  position: relative;
+}
+
+.bonus-btn::after {
+  content: '🎁';
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 1.2rem;
+  animation: pulse 2s infinite;
+}
+
+.bonus-btn:hover {
+  background: linear-gradient(135deg, #ffb347 0%, #ffd700 100%);
+  box-shadow: 0 12px 35px rgba(255, 215, 0, 0.5);
+  color: #1a1a1a;
+}
+
+/* Pulse animation for bonus button */
+@keyframes bonusPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 12px 35px rgba(255, 215, 0, 0.6);
+  }
+}
+
+.bonus-btn {
+  animation: bonusPulse 3s ease-in-out infinite;
+}
+
+/* Mobile responsive */
+@media (max-width: 1024px) {
+  .floating-buttons {
+    right: 15px;
+    bottom: 15px;
+    gap: 0.75rem;
+  }
+  
+  .floating-btn {
+    padding: 0.875rem 1.25rem;
+    font-size: 0.9rem;
+  }
+  
+  .floating-btn span {
+    display: none;
+  }
+  
+  .floating-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    justify-content: center;
+    padding: 0;
+  }
+  
+  .floating-btn i {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-buttons {
+    right: 10px;
+    bottom: 10px;
+    gap: 0.5rem;
+  }
+  
+  .floating-btn {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .floating-btn i {
+    font-size: 1.1rem;
+  }
+}
+
+/* Accessibility improvements */
+.floating-btn:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.5);
+  outline-offset: 2px;
+}
+
+/* Animation variants for different buttons */
+.floating-btn:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.floating-btn:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+.floating-btn:nth-child(3) {
+  animation-delay: 1s;
+}
+
+/* Hover effects with different timings */
+.register-btn:hover {
+  animation-duration: 1.5s;
+}
+
+.login-btn:hover {
+  animation-duration: 2s;
+}
+
+.bonus-btn:hover {
+  animation-duration: 1s;
+}
+
+/* Special notification badge for promotions */
+.floating-btn.has-notification::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 12px;
+  height: 12px;
+  background: #ef4444;
+  border-radius: 50%;
+  border: 2px solid white;
+  animation: notification 2s ease-in-out infinite;
+}
+
+@keyframes notification {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .floating-btn {
+    animation: none;
+  }
+  
+  .bonus-btn {
+    animation: none;
+  }
+  
+  .floating-btn::after {
+    animation: none;
+  }
+}

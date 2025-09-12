@@ -1,0 +1,2180 @@
+/* Common page styles */
+.page-header {
+  text-align: center;
+  padding: 4rem 0 2rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+  border-radius: var(--border-radius);
+  margin-bottom: 3rem;
+}
+
+h2 {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: var(--gold) !important;
+  margin-bottom: 1.5rem !important;
+  text-align: center;
+  letter-spacing: -0.5px !important;
+  line-height: 1.2 !important;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+
+.page-subtitle {
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin-top: 1rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-description {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+/* Game Catalog Styles */
+.game-catalog .overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.overview-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--animation-speed) ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+}
+
+.overview-content h3 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Games Grid */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.game-info {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.game-info h4 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.game-features {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background: var(--primary-gradient);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.game-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-play {
+  background: var(--primary-gradient);
+  color: white;
+  flex: 1;
+}
+
+/* Live Game Indicator */
+.live-game {
+  position: relative;
+}
+
+.live-indicator {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #ef4444;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  animation: pulse 2s infinite;
+}
+
+.live-indicator i {
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0.3; }
+}
+
+/* Sports Grid */
+.sports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 500px));	
+  gap: 2rem;
+}
+
+.sport-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--animation-speed) ease;
+}
+
+.sport-card img {
+	height: 200px;
+	width: 100%;
+	object-fit: cover;
+}
+
+.sport-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.sport-info {
+  padding: 2rem;
+}
+
+.sport-info h4 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.sport-info ul {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.sport-info li {
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.sport-info li::before {
+  content: '⚽';
+  position: absolute;
+  left: 0;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--animation-speed) ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+}
+
+.feature-card i {
+  font-size: 3rem;
+  color: #667eea;
+  margin-bottom: 1.5rem;
+}
+
+.feature-card h4 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+/* Blog Styles */
+.blog-intro {
+  padding: 3rem 0;
+}
+
+.intro-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.trust-factors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.factor {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.factor i {
+  font-size: 2.5rem;
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.factor h4 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+/* Win Stories */
+.wins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.win-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--animation-speed) ease;
+}
+
+.win-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  border-color: rgba(102, 126, 234, 0.3);
+}
+
+.win-content {
+  padding: 2rem;
+}
+
+.win-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.win-header h4 {
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.win-amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.win-details {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.detail i {
+  color: #667eea;
+}
+
+/* Forum & Comparison Styles */
+.comparisons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.comparison-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.08);
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--animation-speed) ease;
+}
+
+.comparison-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.15);
+}
+
+.comparison-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  background: #f3f4f6;
+}
+
+.comparison-content {
+  padding: 2rem;
+}
+
+.comparison-content h3 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.advantage {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.advantage i {
+  color: #22c55e;
+}
+
+.comparison-content p {
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.comparison-content .btn {
+  margin-top: 0.5rem;
+}
+
+/* Key Advantages */
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.advantage-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.08);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 2rem;
+  text-align: center;
+  transition: all var(--animation-speed) ease;
+}
+
+.advantage-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f3f4f6;
+  border-radius: 50%;
+}
+
+.advantage-content {
+  margin-top: 1rem;
+}
+
+.advantage-icon {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.advantage-card h4 {
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.advantage-card p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+/* Comparison Table */
+.comparison-table-container {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  min-width: 700px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 1rem 1.5rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(102, 126, 234, 0.08);
+}
+
+.comparison-table th {
+  background: var(--primary-gradient);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.comparison-table td {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.comparison-table .winner {
+  color: var(--gold);
+  font-weight: 700;
+  background: rgba(255, 215, 0, 0.08);
+}
+
+/* Game Strategies & Tips */
+.strategies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.strategy-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.08);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: all var(--animation-speed) ease;
+}
+
+.strategy-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  background: #f3f4f6;
+  border-radius: var(--border-radius);
+  margin-bottom: 1rem;
+}
+
+.strategy-content h4 {
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.strategy-content p {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.strategy-content ul {
+  margin-bottom: 1rem;
+  padding-left: 1.2rem;
+}
+
+.strategy-content ul li {
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+  list-style: disc;
+}
+
+/* Player Reviews */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.review-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.08);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--animation-speed) ease;
+}
+
+.review-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  background: #f3f4f6;
+}
+
+.review-content {
+  flex: 1;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.review-header h4 {
+  color: var(--text-primary);
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.rating {
+  color: #fbbf24;
+  font-size: 1.1rem;
+}
+
+.review-content blockquote {
+  font-style: italic;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  line-height: 1.5;
+  border-left: 3px solid #667eea;
+  padding-left: 1rem;
+}
+
+.review-content cite {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* Why Choose Rajamenang Section */
+.why-choose-rajamenang {
+  margin-bottom: 3rem;
+}
+
+.reasons-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.reasons-content img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  border-radius: var(--border-radius);
+  background: #f3f4f6;
+}
+
+.reasons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.reason {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.reason i {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-top: 0.2rem;
+}
+
+.reason h4 {
+  color: var(--text-primary);
+  margin: 0 0 0.2rem 0;
+}
+
+.reason p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* CTA Section */
+.cta-section {
+  background: var(--primary-gradient);
+  border-radius: var(--border-radius);
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.08);
+}
+
+.cta-content h2 {
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  color: #f3f4f6;
+  margin-bottom: 2rem;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-large {
+  font-size: 1.1rem;
+  padding: 1rem 2.5rem;
+  border-radius: 30px;
+}
+
+@media (max-width: 900px) {
+  .comparisons-grid,
+  .advantages-grid,
+  .strategies-grid,
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+  .reasons-content {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+.win-content blockquote {
+  font-style: italic;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  border-left: 3px solid #667eea;
+  padding-left: 1rem;
+}
+
+/* Categories Grid */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.category-card {
+  display: flex;
+  gap: 2rem;
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--animation-speed) ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.category-content h3 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+/* Stats Display */
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat .number {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.stat .label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.payments {
+  background: var(--background);
+  min-height: 100vh;
+  padding: 0 0 4rem 0;
+}
+
+.payment-overview {
+  margin-bottom: 3rem;
+}
+
+.payment-features {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.payment-features .feature {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 1.5rem 2rem;
+  flex: 1 1 220px;
+  min-width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s;
+}
+
+.payment-features .feature i {
+  font-size: 2rem;
+  color: #667eea;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.payment-features .feature h4 {
+  margin: 0.5rem 0 0.5rem 0;
+  color: var(--text-primary);
+}
+
+.payment-features .feature p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.payment-methods-grid {
+  margin-bottom: 3rem;
+}
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.method-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.method-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.method-content {
+  width: 100%;
+}
+
+.method-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.method-header h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.method-type {
+  background: #e9eafe;
+  color: #667eea;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 1rem;
+}
+
+.method-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 120px;
+}
+
+.detail i {
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.detail .label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.detail .value {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.method-bonus {
+  background: #f5f7fa;
+  color: #e67e22;
+  font-weight: 600;
+  border-radius: 1rem;
+  padding: 0.3rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.method-bonus i {
+  color: #e67e22;
+}
+
+.method-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.method-actions .btn {
+  font-size: 0.95rem;
+  padding: 0.5rem 1.2rem;
+}
+
+.deposit-process, .withdrawal-process {
+  margin-bottom: 3rem;
+}
+
+.process-content {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.process-content img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  background: #f5f7fa;
+  border-radius: var(--border-radius);
+  border: 1px solid #e2e8f0;
+}
+
+.process-steps {
+  display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+  justify-content: center;
+	gap: 1.5rem;
+  flex: 1;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.step-number {
+  background: #667eea;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 2.2rem;
+  height: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  margin-top: 0.2rem;
+}
+
+.step-content h4 {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.step-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}
+
+.payment-bonuses {
+  margin-bottom: 3rem;
+}
+
+.promotions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.promotion-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.promotion-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.promotion-content h3 {
+  margin: 0.5rem 0 0.3rem 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.promotion-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.promotion-badge .amount {
+  background: #e9eafe;
+  color: #667eea;
+  font-weight: 700;
+  border-radius: 1rem;
+  padding: 0.2rem 0.8rem;
+  font-size: 1rem;
+  display: inline-block;
+}
+
+.promotion-badge .extra {
+  background: #fceabb;
+  color: #b88900;
+  font-weight: 600;
+  border-radius: 1rem;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.95rem;
+  display: inline-block;
+}
+
+.promotion-details p {
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  margin-bottom: 0.5rem;
+}
+
+.promotion-info {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.promotion-info .info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}
+
+.promotion-actions {
+  margin-top: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.promotion-actions .btn {
+  min-width: 120px;
+}
+
+/* Sports Bonuses */
+.sports-bonuses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.sports-bonus-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 280px;
+  max-width: 340px;
+  flex: 1 1 300px;
+}
+
+.sports-bonus-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.sports-bonus-content h3 {
+  margin: 0.5rem 0 0.3rem 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.bonus-value {
+  background: #e9eafe;
+  color: #667eea;
+  font-weight: 700;
+  border-radius: 1rem;
+  padding: 0.2rem 0.8rem;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.sports-bonus-content p {
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  margin-bottom: 0.5rem;
+}
+
+.sports-bonus-content ul {
+  margin: 0 0 0.5rem 1.2rem;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  list-style: disc;
+}
+
+.sports-bonus-content li {
+  margin-bottom: 0.2rem;
+}
+
+.sports-bonus-content .btn {
+  margin-top: 0.5rem;
+}
+
+/* VIP Loyalty Club */
+.vip-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.vip-level-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 260px;
+  max-width: 320px;
+  flex: 1 1 260px;
+}
+
+.vip-level-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.vip-content h3 {
+  margin: 0.5rem 0 0.3rem 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.vip-requirement {
+  background: #e9eafe;
+  color: #667eea;
+  font-weight: 600;
+  border-radius: 1rem;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.vip-benefits {
+  margin: 0.5rem 0 1rem 0;
+  padding: 0 0 0 1.2rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  list-style: disc;
+}
+
+.vip-benefits li {
+  margin-bottom: 0.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.vip-content .btn {
+  margin-top: 0.5rem;
+}
+
+/* Seasonal Promotions */
+.seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.seasonal-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.seasonal-card img {
+  width: auto;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.seasonal-content h3 {
+  margin: 0.5rem 0 0.3rem 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.seasonal-details {
+  display: flex;
+	flex-direction: column;
+  gap: 1.2rem;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.seasonal-details .detail {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}
+
+.seasonal-content .btn {
+  margin-top: 0.5rem;
+}
+
+/* How to Claim Steps */
+.claim-process {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.claim-process img {
+  width: 180px;
+  height: auto;
+  border-radius: var(--border-radius);
+  background: #f5f7fa;
+  border: 1px solid #e2e8f0;
+  object-fit: contain;
+}
+
+.claim-steps {
+  display: flex;
+	align-items: center;
+  flex-direction: column;
+  gap: 1.2rem;
+  flex: 1;
+  min-width: 260px;
+}
+
+.claim-steps .step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.claim-steps .step-number {
+  background: #667eea;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 2.2rem;
+  height: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  margin-top: 0.2rem;
+}
+
+.claim-steps .step-content h4 {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.claim-steps .step-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}
+
+/* Bonus Terms */
+.terms-content {
+  margin-bottom: 2rem;
+}
+
+.terms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.term-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 180px;
+}
+
+.term-card i {
+  font-size: 1.5rem;
+  color: #667eea;
+  margin-bottom: 0.5rem;
+}
+
+.term-card h4 {
+  margin: 0 0 0.3rem 0;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+}
+
+.term-card p {
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  margin: 0;
+}
+
+/* CTA Section for Bonuses */
+.cta-section {
+  margin: 3rem 0 0 0;
+}
+
+.cta-content {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+.cta-content h2 {
+  color: var(--text-primary);
+  margin-bottom: 0.7rem;
+}
+
+.cta-content p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.cta-highlights {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.highlight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #e9eafe;
+  color: #667eea;
+  border-radius: 1rem;
+  padding: 0.3rem 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.cta-actions .btn {
+  min-width: 150px;
+}
+
+@media (max-width: 900px) {
+  .promotions-grid,
+  .seasonal-grid {
+    grid-template-columns: 1fr;
+  }
+  .sports-bonuses,
+  .vip-levels {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .cta-highlights {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+}
+
+
+.bonuses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.bonus-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.bonus-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.bonus-content h4 {
+  margin: 0.5rem 0 0.3rem 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.bonus-amount {
+  background: #e9eafe;
+  color: #667eea;
+  font-weight: 700;
+  border-radius: 1rem;
+  padding: 0.2rem 0.8rem;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.bonus-content p {
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  margin-bottom: 0.5rem;
+}
+
+.bonus-content ul {
+  margin: 0 0 0.7rem 1.2rem;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.bonus-content .btn {
+  font-size: 0.95rem;
+  padding: 0.5rem 1.2rem;
+}
+
+.security-features {
+  margin-bottom: 3rem;
+}
+
+.security-content {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.security-content img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  background: #f5f7fa;
+  border-radius: var(--border-radius);
+  border: 1px solid #e2e8f0;
+}
+
+.security-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.security-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.security-item i {
+  color: #667eea;
+  font-size: 1.5rem;
+  margin-top: 0.2rem;
+}
+
+.security-item h4 {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.security-item p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}
+
+.payment-support {
+  margin-bottom: 3rem;
+}
+
+.support-content {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.support-options {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.support-option {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-width: 280px;
+  flex: 1 1 280px;
+}
+
+.support-option img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background: #f5f7fa;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.support-info h4 {
+  margin: 0 0 0.2rem 0;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+}
+
+.support-info p {
+  margin: 0 0 0.5rem 0;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+}
+
+.support-info .btn {
+  font-size: 0.95rem;
+  padding: 0.4rem 1.1rem;
+}
+
+.cta-section {
+  margin: 3rem 0 0 0;
+  background: linear-gradient(90deg, #667eea 0%, #5a67d8 100%);
+  border-radius: var(--border-radius);
+  color: #fff;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 8px 32px rgba(102,126,234,0.08);
+  text-align: center;
+}
+
+.cta-content h2 {
+  color: #fff;
+  margin-bottom: 0.7rem;
+  font-size: 2rem;
+}
+
+.cta-content p {
+  color: #e9eafe;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.cta-stats {
+  display: flex;
+  gap: 2.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.cta-stats .stat {
+  background: rgba(255,255,255,0.08);
+  border-radius: 1rem;
+  padding: 1rem 2rem;
+  min-width: 120px;
+}
+
+.cta-stats .number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  display: block;
+}
+
+.cta-stats .label {
+  color: #e9eafe;
+  font-size: 1rem;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-actions .btn {
+  font-size: 1.1rem;
+  padding: 0.8rem 2rem;
+  border-radius: 2rem;
+  font-weight: 600;
+}
+
+.cta-actions .btn-primary {
+  background: #fff;
+  color: #667eea;
+}
+
+.cta-actions .btn-secondary {
+  background: #e9eafe;
+  color: #667eea;
+}
+
+.cta-actions .btn-accent {
+  background: #e67e22;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .payment-features,
+  .methods-grid,
+  .bonuses-grid,
+  .cta-stats {
+    flex-direction: column;
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem;
+  }
+  .process-content,
+  .security-content,
+  .support-content {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .cta-section {
+    padding: 2rem 1rem;
+  }
+}
+
+/* Community Spirit */
+.spirit-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.spirit-content img {
+	width: 300px;
+	height: 200px;
+	object-fit: cover;
+}
+
+.spirit-text {
+  flex: 1;
+}
+
+/* Share Story Section */
+.share-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.share-text {
+  flex: 1;
+}
+
+.share-benefits {
+  margin: 2rem 0;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+.benefit i {
+  color: #667eea;
+  font-size: 1.2rem;
+}
+
+/* Testimonials Slider */
+.testimonials-slider {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.testimonial-card blockquote {
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.testimonial-card cite {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Bonuses & Promotions Page Styles */
+.bonuses-promotions {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+.bonuses-promotions .page-header {
+  text-align: center;
+  padding: 4rem 0 2rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-radius: var(--border-radius);
+  margin-bottom: 3rem;
+}
+
+/* Start Generation Here */
+.sports-bonus-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+  border: 3px solid rgba(255, 255, 255, 0.1);
+}
+
+.sports-bonus-icon i {
+  font-size: 2rem;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.sports-bonus-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 40px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+}
+/* End Generation Here */
+
+
+.bonuses-promotions .page-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+}
+
+.bonuses-promotions .page-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Welcome Bonus Hero Section */
+.welcome-bonus-hero {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
+  border-radius: var(--border-radius);
+  padding: 3rem;
+  margin-bottom: 3rem;
+  border: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.welcome-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-details h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.bonus-highlight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.bonus-amount {
+  font-size: 4rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ffa500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bonus-extra {
+  font-size: 1.5rem;
+  color: #4ecdc4;
+  font-weight: 600;
+}
+
+.bonus-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--border-radius);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.feature i {
+  color: #667eea;
+  font-size: 1.2rem;
+}
+
+.welcome-actions {
+  text-align: center;
+}
+
+/* Active Promotions */
+.active-promotions {
+  margin-bottom: 3rem;
+}
+
+.active-promotions h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.promotions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.promotion-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.promotion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+}
+
+.promotion-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.promotion-content {
+  padding: 2rem;
+}
+
+.promotion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.promotion-header h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.promotion-badge {
+  text-align: right;
+}
+
+.promotion-badge .amount {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ff6b6b;
+}
+
+.promotion-badge .extra {
+  display: block;
+  font-size: 0.9rem;
+  color: #4ecdc4;
+}
+
+.promotion-details p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.promotion-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.info-item i {
+  color: #667eea;
+}
+
+.promotion-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* VIP Club Section */
+.vip-club {
+  margin-bottom: 3rem;
+}
+
+.vip-club h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, #ffd700 0%, #ffa500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vip-levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.vip-level {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.vip-level:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(255, 215, 0, 0.2);
+}
+
+.vip-level h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.vip-level.bronze h3 {
+  color: #cd7f32;
+}
+
+.vip-level.silver h3 {
+  color: #c0c0c0;
+}
+
+.vip-level.gold h3 {
+  color: #ffd700;
+}
+
+.vip-level.diamond h3 {
+  color: #b9f2ff;
+}
+
+.vip-requirement {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.vip-benefits {
+  list-style: none;
+  padding: 0;
+}
+
+.vip-benefits li {
+  padding: 0.5rem 0;
+  color: var(--text-primary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.vip-benefits li:last-child {
+  border-bottom: none;
+}
+
+/* Terms & Conditions */
+.terms-conditions {
+  margin-bottom: 3rem;
+}
+
+.terms-conditions h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.terms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.term-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .sports-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .spirit-content,
+  .share-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .category-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .wins-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .win-details {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .stats {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header {
+    padding: 2rem 0 1rem;
+  }
+  
+  .feature-card {
+    padding: 1.5rem;
+  }
+  
+  .win-content {
+    padding: 1.5rem;
+  }
+  
+  .category-card {
+    padding: 1.5rem;
+  }
+}
